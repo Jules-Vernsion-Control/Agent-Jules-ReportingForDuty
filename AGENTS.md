@@ -13,6 +13,7 @@ This repository serves as a comprehensive knowledge base and capability map for 
 
 ## Maintenance Procedures
 - **Pre-commit**: Always run verification steps to ensure documentation links are valid and SDK structures are correct.
+- **Testing**: Run SDK tests against the `tools/mock-api` server before submitting changes to the `sdk/` directory.
 - **Updates**: Regularly sync internal knowledge from `jules.google` and `jules.google/docs` into this repository.
 
 ## Language Specifics

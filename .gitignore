@@ -325,3 +325,7 @@ bld/
 # Others
 .DS_Store
 Thumbs.db
+
+# Mock API
+tools/mock-api/node_modules/
+tools/mock-api/mock_server.log

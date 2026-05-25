@@ -14,6 +14,6 @@
   "author": "Google Labs",
   "license": "Apache-2.0",
   "dependencies": {
-    "axios": "^1.6.0"
+    "axios": "^1.16.1"
   }
 }

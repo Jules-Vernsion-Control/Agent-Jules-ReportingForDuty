@@ -6,30 +6,26 @@ Welcome, intrepid developer. This guide is your sextant and compass for navigati
 
 Jules is not merely a script runner; it is a sophisticated coding agent capable of high-level reasoning and autonomous execution across your entire codebase.
 
+**[Explore the Full Capabilities Compendium](CAPABILITIES.md)**
+
 ### 1. Bug Hunting & Rectification
-Jules can diagnose complex runtime errors, trace stack traces, and fix logic bugs.
-- **How it works**: Jules clones your repo, reproduces the issue (if tests are provided), and iterates on a fix.
-- **Example**: *"Fix the NullPointerException in UserManager.java when the email is missing from the payload."*
+Jules can diagnose complex runtime errors, trace stack traces, and fix logic bugs. It also features **CI-Fixer**, automatically resolving build failures in pull requests.
 - **Reference**: [Running Tasks](https://jules.google/docs/running-tasks/)
 
 ### 2. Feature Building & Architectural Expeditions
-From small components to complex modules, Jules can build new features from natural language prompts.
-- **Visual Context**: You can attach UI mockups (PNG/JPEG) to help Jules understand front-end requirements.
-- **Example**: *"Implement a new 'Search' component in React that debounces API calls and displays results in a grid."*
+From small components to complex modules, Jules can build new features from natural language prompts. You can also start **Repoless** sessions for instant ideation without a repository.
 - **Reference**: [Planning](https://jules.google/docs/review-plan/)
 
 ### 3. Test Fortification
-Jules can generate unit, integration, and property-based tests for existing or new code.
-- **Support**: Python (pytest), Node (Jest/Vitest), Java (JUnit), Go, and Rust.
-- **Example**: *"Add 80% test coverage to the services/auth.py module using pytest."*
+Jules can generate unit, integration, and property-based tests for existing or new code. It uses **Playwright** to verify frontend changes with screenshots.
+- **Support**: Python, Node, Java, Go, and Rust.
 
 ### 4. Proactive Maintenance (Suggested Tasks)
-Jules scans your repo for `#TODO` comments and technical debt, proactively suggesting fixes.
-- **Enabling**: Toggle "Proactivity" in the repo settings.
+Jules scans your repo for `#TODO` comments, technical debt, and **performance optimizations**, proactively suggesting fixes.
 - **Reference**: [Suggested Tasks](https://jules.google/docs/suggested-tasks/)
 
-### 5. Scheduled Voyages
-Set up recurring maintenance tasks (daily/weekly) for dependency updates, security scans, or performance optimizations.
+### 5. Scheduled Voyages & Maintenance
+Set up recurring maintenance tasks for dependency updates, security scans, or routine cleanup.
 - **Reference**: [Scheduled Tasks](https://jules.google/docs/scheduled-tasks/)
 
 ---
@@ -38,32 +34,25 @@ Set up recurring maintenance tasks (daily/weekly) for dependency updates, securi
 
 ### 🌐 The Web Portal
 The primary mission control for Jules. Visit [jules.google.com](https://jules.google.com) to start tasks, review plans, and chat with Jules in real-time.
-- **Key Feature**: Interactive diff viewer and real-time activity feed.
+- **Key Feature**: Interactive **Planning Critic** and real-time activity feed.
 
 ### 💻 Jules Tools (CLI)
-For developers who live in the terminal. Install via `npm install -g @google/jules`.
-- **Command Dashboard**: Run `jules` for a full TUI experience.
-- **Remote Commands**: `jules remote new --session "fix bug"` starts a cloud session.
+For developers who live in the terminal.
+- **New Features**: Parallel task execution, repo inference, and side-by-side diffs.
 - **Reference**: [CLI Docs](https://jules.google/docs/cli/reference/)
 
 ### 🔌 REST API
 Build your own integrations or automated workflows.
-- **Base URL**: `https://jules.googleapis.com/v1alpha`
-- **Auth**: API Key via `x-goog-api-key` header.
+- **New Features**: Activity filters and file output retrieval in git patch format.
 - **Reference**: [API Docs](https://jules.google/docs/api/reference/)
 
 ---
 
 ## ⚓ Environment Configuration
 
-Jules operates in a secure Ubuntu-based VM pre-loaded with:
+Jules operates in a secure 20GB Ubuntu-based VM pre-loaded with:
 - **Languages**: Python 3.12, Node 22, Java 21, Go 1.24, Rust 1.87.
-- **Tools**: Docker, Maven, Gradle, Poetry, uv, Bun.
-
-### Setup Scripts
-For custom environments, provide a setup script in the repo configuration.
-- **Example**: `npm install && npm run build`
-- **Tip**: Use `Run and Snapshot` to cache your environment and speed up task initiation.
+- **Tools**: MCP support for Linear, Stitch, and more.
 - **Reference**: [Environment Setup](https://jules.google/docs/environment/)
 
 ---
@@ -71,8 +60,6 @@ For custom environments, provide a setup script in the repo configuration.
 ## 🗺️ Customizing Jules with AGENTS.md
 
 The most powerful way to guide Jules is by placing an `AGENTS.md` file in your repo root.
-- **Project Context**: Define coding styles, architectural patterns, and prohibited libraries.
-- **Verification**: Specify commands Jules *must* run before considering a task complete.
 - **Reference**: [Example AGENTS.md](customization/EXAMPLE.AGENTS.md)
 
 ---
